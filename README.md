@@ -37,7 +37,8 @@ Server sẽ chạy tại: `http://localhost:3000`
 }
 ```
 [Demo](./public/results/register.png)
-check user [Demo](./public/results/check_user.png)
+
+### Check user [Demo](./public/results/check_user.png)
 ### 2. Đăng nhập
 - **URL**: `POST /auth/login`
 - **Mô tả**: Đăng nhập và tạo session
@@ -49,12 +50,12 @@ check user [Demo](./public/results/check_user.png)
 }
 ```
 [Demo](./public/results/login.png)
-check session [Demo](./public/results/check_session.png)
+### check session [Demo](./public/results/check_session.png)
 ### 3. Đăng xuất
 - **URL**: `GET /auth/logout`
 - **Mô tả**: Đăng xuất và xóa session
 [Demo](./public/results/logout.png)
-check xóa session [Demo](./public/results/cookie_deleted.png)
+### check xóa session [Demo](./public/results/cookie_deleted.png)
 ### 4. Xem thông tin cá nhân
 - **URL**: `GET /auth/profile`
 - **Mô tả**: Lấy thông tin người dùng đã đăng nhập (route được bảo vệ)
